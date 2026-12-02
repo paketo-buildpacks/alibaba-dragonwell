@@ -203,16 +203,16 @@ api = "0.7"
       uri = "https://openjdk.java.net/legal/gplv2+ce.html"
 
   [[metadata.dependencies]]
-    cpes = ["cpe:2.3:a:oracle:jdk:1.8.0:update502:*:*:*:*:*:*:*"]
+    cpes = ["cpe:2.3:a:oracle:jdk:1.8.0:update514:*:*:*:*:*:*:*"]
     id = "jdk"
     name = "Dragonwell JDK"
-    purl = "pkg:generic/alibaba/dragonwell-jdk@8.0.502?arch=arm64"
-    sha256 = "5ec5bab960479f59f87062c183818b8d1c39d9fd3c5a9572992106bd670ace54"
-    source = "https://github.com/dragonwell-project/dragonwell8/archive/refs/tags/dragonwell-extended-8.30.29_jdk8u502-ga.tar.gz"
-    source-sha256 = "f60a024f0d6fa18694b7924d072dc56976b3e03b4c89e49453bd48a62bbd0b08"
+    purl = "pkg:generic/alibaba/dragonwell-jdk@8.0.514?arch=arm64"
+    sha256 = "a4b6fd6946f15b356f43fb45edafaac17f36a9bfbebde06043a6fdda11a14632"
+    source = "https://github.com/dragonwell-project/dragonwell8/archive/refs/tags/dragonwell-extended-8.31.30_jdk8u514-ga.tar.gz"
+    source-sha256 = "2ace215e9417a3ea4d6016b561f2b7f8ffe3bfc66ca52931c2b91a09e7e80a25"
     stacks = ["*"]
-    uri = "https://github.com/dragonwell-project/dragonwell8/releases/download/dragonwell-extended-8.30.29_jdk8u502-ga/Alibaba_Dragonwell_Extended_8.30.29_aarch64_linux.tar.gz"
-    version = "8.0.502"
+    uri = "https://github.com/dragonwell-project/dragonwell8/releases/download/dragonwell-extended-8.31.30_jdk8u514-ga/Alibaba_Dragonwell_Extended_8.31.30_aarch64_linux.tar.gz"
+    version = "8.0.514"
 
     [[metadata.dependencies.licenses]]
       type = "GPL-2.0 WITH Classpath-exception-2.0"
